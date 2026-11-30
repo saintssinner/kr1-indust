@@ -6,11 +6,11 @@
 
 ## Окружение
 
-- ОС: <Windows 11>
-- Node.js: <v24.21.0>
-- npm: <11.19.0>
-- Git: <git version 2.55.0.windows.5>
-- Браузер: <Chrome>
+- ОС: Windows 11
+- Node.js: v24.21.0
+- npm: 11.19.0
+- Git: git version 2.55.0.windows.5
+- Браузер: Chrome
 
 ## Запуск
 Из корня репозитория:
